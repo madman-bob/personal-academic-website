@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     $if(author)$
     <meta name="author" content="$for(author)$$author$$sep$, $endfor$"/>
+    $else$
+    <meta name="author" content="Robert Wright"/>
     $endif$
     $if(abstract)$
     <meta name="description" content="$abstract$"/>
