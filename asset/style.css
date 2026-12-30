@@ -1,6 +1,7 @@
 body {
     padding: 1em;
     font-family: Verdana, sans-serif;
+    line-height: 1.5;
     background-color: #3C1518;
 }
 
@@ -56,6 +57,16 @@ a:not(:has(img)) {
     }
 }
 
+.hide {
+    display: none;
+}
+
+h1 + time {
+    display: inline-block;
+    float: right;
+    color: #69140E;
+}
+
 .contact-me a {
     display: inline-block;
     width: 16px;
@@ -72,5 +83,37 @@ a:not(:has(img)) {
     p:has(.profile) {
         display: flex;
         justify-content: center;
+    }
+}
+
+pre {
+    display: flex;
+    justify-content: center;
+    margin: 1em 0;
+
+    code {
+        padding: 0.5em 1em;
+        overflow: auto;
+    }
+}
+
+code {
+    line-height: 1;
+    font-size: large;
+    background-color: #EEEEEE;
+    padding: 0 2px;
+}
+
+math {
+    font-family: "Computer Modern", serif;
+
+    &[display="block"] semantics {
+        background-color: #EEEEEE;
+        margin: 1em 0;
+        padding: 1em 1em 0.5em 1em;
+    }
+
+    mtext {
+        font-family: Verdana, sans-serif;
     }
 }
