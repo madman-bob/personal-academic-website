@@ -36,4 +36,4 @@ jobs:
           echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
           chmod 600 ~/.ssh/id_rsa
           echo "$HOST_SSH_FINGERPRINT" > ~/.ssh/known_hosts
-          rsync -a -e "ssh -p $HOST_PORT" _output/ "$HOST_USERNAME@$HOST_ADDRESS:$HOST_PATH"
+          rsync -a -e "ssh -p $HOST_PORT" --del _output/ "$HOST_USERNAME@$HOST_ADDRESS:$HOST_PATH"
